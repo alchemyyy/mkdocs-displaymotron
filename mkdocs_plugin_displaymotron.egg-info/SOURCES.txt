@@ -1,0 +1,8 @@
+setup.py
+mkdocs_plugin_displaymotron.egg-info/PKG-INFO
+mkdocs_plugin_displaymotron.egg-info/SOURCES.txt
+mkdocs_plugin_displaymotron.egg-info/dependency_links.txt
+mkdocs_plugin_displaymotron.egg-info/entry_points.txt
+mkdocs_plugin_displaymotron.egg-info/requires.txt
+mkdocs_plugin_displaymotron.egg-info/top_level.txt
+plugin_displaymotron/plugin.py

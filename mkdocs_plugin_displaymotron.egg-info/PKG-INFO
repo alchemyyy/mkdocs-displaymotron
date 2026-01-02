@@ -1,0 +1,4 @@
+Metadata-Version: 2.1
+Name: mkdocs-plugin-displaymotron
+Version: 0.1
+Summary: MkDocs plugin to convert image syntax to video elements for video files
